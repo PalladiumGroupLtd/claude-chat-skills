@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Pre-production.** Experimental, provided as-is, no warranty. Behaviour and outputs may change between releases. Validate converted skills before relying on them. Not affiliated with or endorsed by Anthropic.
+
+
 # Claude chat skills: authoring and plugin conversion
 
 Two [Agent Skills](https://agentskills.io) for use inside the **claude.ai chat sandbox** (the Code Execution / File Creation environment), one for authoring new skills end-to-end, one for porting existing Claude Code / Cowork plugins into chat-compatible `.skill` files.
